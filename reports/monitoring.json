@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T20:50:51+00:00",
+  "checked_at": "2026-12-16T12:50:53+00:00",
   "status": "ok",
   "problems": [],
   "test_mae_1day": 16.077,
@@ -8,45 +8,45 @@
     "mae_1day": 19.95,
     "mae_by_days_ahead": {
       "1": 19.95,
-      "2": 28.3,
-      "3": 29.46
+      "2": 28.28,
+      "3": 29.34
     },
-    "range_coverage": 0.699
+    "range_coverage": 0.701
   },
   "drift": [
     {
       "feature": "aqi_today",
-      "shift_vs_normal_season": -0.03,
+      "shift_vs_normal_season": -0.02,
       "status": "normal",
-      "psi": 0.054,
+      "psi": 0.052,
       "psi_normal_max": 0.823
     },
     {
       "feature": "pm2_5_today",
-      "shift_vs_normal_season": 0.01,
+      "shift_vs_normal_season": 0.02,
       "status": "normal",
-      "psi": 0.039,
+      "psi": 0.04,
       "psi_normal_max": 0.97
     },
     {
       "feature": "pm10_today",
       "shift_vs_normal_season": -0.41,
       "status": "normal",
-      "psi": 0.361,
+      "psi": 0.363,
       "psi_normal_max": 0.78
     },
     {
       "feature": "temperature_today",
-      "shift_vs_normal_season": 0.88,
+      "shift_vs_normal_season": 0.96,
       "status": "normal",
-      "psi": 0.946,
+      "psi": 1.01,
       "psi_normal_max": 0.926
     },
     {
       "feature": "humidity_today",
-      "shift_vs_normal_season": -0.75,
+      "shift_vs_normal_season": -0.74,
       "status": "normal",
-      "psi": 0.619,
+      "psi": 0.613,
       "psi_normal_max": 1.487
     },
     {
@@ -65,9 +65,9 @@
     },
     {
       "feature": "pressure_today",
-      "shift_vs_normal_season": 1.16,
+      "shift_vs_normal_season": 1.18,
       "status": "unusual",
-      "psi": 1.217,
+      "psi": 1.228,
       "psi_normal_max": 3.306
     }
   ]
