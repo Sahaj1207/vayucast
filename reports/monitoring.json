@@ -1,74 +1,74 @@
 {
-  "checked_at": "2026-12-19T06:52:59+00:00",
+  "checked_at": "2026-12-20T06:57:46+00:00",
   "status": "ok",
   "problems": [],
   "test_mae_1day": 16.077,
   "live_performance": {
-    "n_scored": 1026,
-    "mae_1day": 20.2,
+    "n_scored": 1053,
+    "mae_1day": 20.02,
     "mae_by_days_ahead": {
-      "1": 20.2,
-      "2": 28.31,
-      "3": 28.89
+      "1": 20.02,
+      "2": 28.4,
+      "3": 28.77
     },
-    "range_coverage": 0.701
+    "range_coverage": 0.705
   },
   "drift": [
     {
       "feature": "aqi_today",
-      "shift_vs_normal_season": -0.05,
+      "shift_vs_normal_season": -0.08,
       "status": "normal",
-      "psi": 0.071,
-      "psi_normal_max": 1.979
+      "psi": 0.077,
+      "psi_normal_max": 1.56
     },
     {
       "feature": "pm2_5_today",
-      "shift_vs_normal_season": -0.02,
+      "shift_vs_normal_season": -0.05,
       "status": "normal",
-      "psi": 0.053,
-      "psi_normal_max": 2.213
+      "psi": 0.073,
+      "psi_normal_max": 1.505
     },
     {
       "feature": "pm10_today",
-      "shift_vs_normal_season": -0.44,
+      "shift_vs_normal_season": -0.46,
       "status": "normal",
-      "psi": 0.391,
-      "psi_normal_max": 0.69
+      "psi": 0.426,
+      "psi_normal_max": 0.598
     },
     {
       "feature": "temperature_today",
-      "shift_vs_normal_season": 1.0,
+      "shift_vs_normal_season": 1.04,
       "status": "unusual",
-      "psi": 1.527,
-      "psi_normal_max": 0.403
+      "psi": 1.567,
+      "psi_normal_max": 0.347
     },
     {
       "feature": "humidity_today",
-      "shift_vs_normal_season": -0.67,
+      "shift_vs_normal_season": -0.64,
       "status": "normal",
-      "psi": 0.618,
-      "psi_normal_max": 2.095
+      "psi": 0.605,
+      "psi_normal_max": 2.472
     },
     {
       "feature": "wind_speed_today",
-      "shift_vs_normal_season": -0.58,
+      "shift_vs_normal_season": -0.6,
       "status": "normal",
-      "psi": 0.402,
-      "psi_normal_max": 0.265
+      "psi": 0.434,
+      "psi_normal_max": 0.291
     },
     {
       "feature": "rain_today",
       "shift_vs_normal_season": -0.15,
       "status": "normal",
-      "psi": 0.05,
-      "psi_normal_max": 0.143
+      "psi": 0.046,
+      "psi_normal_max": 0.155
     },
     {
       "feature": "pressure_today",
       "shift_vs_normal_season": 1.13,
       "status": "unusual",
-      "psi": 1.171,
-      "psi_normal_max": 3.758
+      "psi": 1.144,
+      "psi_normal_max": 3.835
     }
   ]
 }
