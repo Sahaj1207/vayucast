@@ -1,145 +1,145 @@
 {
   "chosen_model": "xgboost",
-  "trained_at": "2026-12-20T07:53:10+00:00",
+  "trained_at": "2026-12-27T08:44:28+00:00",
   "data_range": [
     "2022-08-04",
-    "2026-12-13"
+    "2026-12-20"
   ],
-  "test_period_start": "2025-12-14",
+  "test_period_start": "2025-12-21",
   "n_features": 54,
   "cv_mae_by_model": {
-    "ridge": 21.18,
-    "random_forest": 19.95,
-    "xgboost": 19.44
+    "ridge": 21.09,
+    "random_forest": 19.72,
+    "xgboost": 19.23
   },
   "test": {
     "1": {
-      "mae": 16.332,
-      "rmse": 31.369,
-      "r2": 0.882,
-      "category_accuracy": 0.777,
+      "mae": 16.454,
+      "rmse": 31.364,
+      "r2": 0.88,
+      "category_accuracy": 0.773,
       "interval_coverage": 0.751
     },
     "2": {
-      "mae": 22.002,
-      "rmse": 40.157,
-      "r2": 0.806,
-      "category_accuracy": 0.708,
-      "interval_coverage": 0.729
+      "mae": 22.102,
+      "rmse": 40.11,
+      "r2": 0.804,
+      "category_accuracy": 0.711,
+      "interval_coverage": 0.728
     },
     "3": {
-      "mae": 23.567,
-      "rmse": 42.105,
-      "r2": 0.787,
+      "mae": 23.583,
+      "rmse": 42.057,
+      "r2": 0.785,
       "category_accuracy": 0.676,
-      "interval_coverage": 0.724
+      "interval_coverage": 0.719
     }
   },
   "improvement_vs_persistence_pct": {
-    "1": 16.2,
-    "2": 22.7,
-    "3": 28.3
+    "1": 16.7,
+    "2": 23.3,
+    "3": 28.7
   },
   "mae_by_city_1day": {
-    "Belagavi": 7.42,
-    "Bengaluru": 7.2,
-    "Delhi": 50.02,
-    "Hyderabad": 9.96,
-    "Kolhapur": 9.1,
-    "Kurnool": 8.65,
-    "Lucknow": 30.73,
-    "Mumbai": 15.04,
-    "Pune": 8.86
+    "Belagavi": 7.53,
+    "Bengaluru": 7.26,
+    "Delhi": 50.92,
+    "Hyderabad": 9.73,
+    "Kolhapur": 9.4,
+    "Kurnool": 8.46,
+    "Lucknow": 30.34,
+    "Mumbai": 15.5,
+    "Pune": 8.95
   },
   "leakage_demo": {
-    "shuffled_kfold_mae": 12.16,
-    "time_based_mae": 15.13
+    "shuffled_kfold_mae": 12.18,
+    "time_based_mae": 15.1
   },
   "shap": {
     "overall_top": {
-      "aqi_1d_ago": 4.599999904632568,
-      "wind_speed_target_day": 4.010000228881836,
-      "pm2_5_today": 3.869999885559082,
-      "aqi_today": 3.630000114440918,
-      "aqi_mean_30d": 2.4800000190734863,
-      "wind_change": 2.3399999141693115,
-      "rain_target_day": 1.5099999904632568,
-      "aqi_mean_3d": 1.340000033378601,
-      "pm10_today": 1.1200000047683716,
-      "aqi_6d_ago": 1.0399999618530273
+      "aqi_1d_ago": 4.539999961853027,
+      "pm2_5_today": 3.940000057220459,
+      "wind_speed_target_day": 3.9000000953674316,
+      "aqi_today": 3.880000114440918,
+      "wind_change": 2.369999885559082,
+      "aqi_mean_30d": 2.3399999141693115,
+      "rain_target_day": 1.7599999904632568,
+      "aqi_6d_ago": 1.350000023841858,
+      "pm10_today": 1.2300000190734863,
+      "aqi_mean_3d": 1.159999966621399
     },
     "by_city": {
       "belagavi": {
-        "aqi_1d_ago": 3.0,
-        "wind_speed_target_day": 2.7699999809265137,
-        "pm2_5_today": 2.0299999713897705,
-        "aqi_today": 1.809999942779541,
-        "wind_change": 1.6399999856948853,
-        "rain_target_day": 1.3899999856948853
+        "aqi_1d_ago": 2.880000114440918,
+        "wind_speed_target_day": 2.569999933242798,
+        "pm2_5_today": 1.9900000095367432,
+        "aqi_today": 1.840000033378601,
+        "wind_change": 1.7300000190734863,
+        "rain_target_day": 1.590000033378601
       },
       "kolhapur": {
-        "aqi_1d_ago": 3.440000057220459,
-        "wind_speed_target_day": 2.8499999046325684,
-        "pm2_5_today": 2.140000104904175,
-        "aqi_today": 1.7899999618530273,
-        "wind_change": 1.690000057220459,
-        "rain_target_day": 1.399999976158142
+        "aqi_1d_ago": 3.450000047683716,
+        "wind_speed_target_day": 2.799999952316284,
+        "pm2_5_today": 2.1600000858306885,
+        "aqi_today": 1.8200000524520874,
+        "wind_change": 1.7699999809265137,
+        "rain_target_day": 1.5099999904632568
       },
       "pune": {
-        "wind_speed_target_day": 4.050000190734863,
-        "aqi_1d_ago": 3.509999990463257,
-        "pm2_5_today": 2.2200000286102295,
-        "aqi_today": 1.8600000143051147,
-        "wind_change": 1.4800000190734863,
-        "aqi_mean_30d": 1.2999999523162842
+        "wind_speed_target_day": 4.019999980926514,
+        "aqi_1d_ago": 3.4100000858306885,
+        "pm2_5_today": 2.190000057220459,
+        "aqi_today": 1.840000033378601,
+        "wind_change": 1.5099999904632568,
+        "rain_target_day": 1.4500000476837158
       },
       "mumbai": {
-        "aqi_1d_ago": 4.199999809265137,
-        "pm2_5_today": 3.700000047683716,
-        "wind_speed_target_day": 2.890000104904175,
-        "pressure_today": 2.440000057220459,
-        "aqi_today": 2.1500000953674316,
+        "aqi_1d_ago": 4.099999904632568,
+        "pm2_5_today": 3.759999990463257,
+        "wind_speed_target_day": 2.880000114440918,
+        "pressure_today": 2.4600000381469727,
+        "aqi_today": 2.440000057220459,
         "wind_change": 2.0399999618530273
       },
       "bengaluru": {
-        "aqi_1d_ago": 3.0399999618530273,
-        "wind_speed_target_day": 2.5899999141693115,
-        "pm2_5_today": 1.9800000190734863,
-        "aqi_today": 1.809999942779541,
-        "wind_change": 1.559999942779541,
-        "rain_target_day": 1.440000057220459
+        "aqi_1d_ago": 2.930000066757202,
+        "wind_speed_target_day": 2.5,
+        "pm2_5_today": 1.9500000476837158,
+        "aqi_today": 1.8200000524520874,
+        "wind_change": 1.5499999523162842,
+        "rain_target_day": 1.5299999713897705
       },
       "hyderabad": {
-        "wind_speed_target_day": 3.2200000286102295,
-        "aqi_1d_ago": 3.059999942779541,
-        "pm2_5_today": 1.899999976158142,
-        "wind_change": 1.5399999618530273,
-        "aqi_today": 1.5,
-        "aqi_mean_30d": 1.25
+        "wind_speed_target_day": 3.140000104904175,
+        "aqi_1d_ago": 2.9800000190734863,
+        "pm2_5_today": 1.7799999713897705,
+        "aqi_today": 1.5499999523162842,
+        "wind_change": 1.5099999904632568,
+        "rain_target_day": 1.2799999713897705
       },
       "kurnool": {
-        "aqi_1d_ago": 3.1500000953674316,
-        "wind_speed_target_day": 2.569999933242798,
-        "pm2_5_today": 2.049999952316284,
-        "wind_change": 1.7599999904632568,
-        "aqi_today": 1.559999942779541,
-        "aqi_mean_30d": 1.25
+        "aqi_1d_ago": 2.940000057220459,
+        "wind_speed_target_day": 2.319999933242798,
+        "pm2_5_today": 1.9900000095367432,
+        "aqi_today": 1.7300000190734863,
+        "wind_change": 1.6299999952316284,
+        "rain_target_day": 1.190000057220459
       },
       "lucknow": {
-        "pm2_5_today": 6.800000190734863,
-        "aqi_1d_ago": 6.489999771118164,
-        "wind_speed_target_day": 6.289999961853027,
-        "aqi_today": 5.739999771118164,
-        "aqi_mean_30d": 4.699999809265137,
-        "wind_change": 4.059999942779541
+        "pm2_5_today": 7.150000095367432,
+        "aqi_1d_ago": 7.099999904632568,
+        "wind_speed_target_day": 6.369999885559082,
+        "aqi_today": 5.96999979019165,
+        "aqi_mean_30d": 4.710000038146973,
+        "wind_change": 3.559999942779541
       },
       "delhi": {
-        "aqi_today": 14.399999618530273,
-        "pm2_5_today": 12.029999732971191,
-        "aqi_1d_ago": 11.529999732971191,
-        "wind_speed_target_day": 8.899999618530273,
-        "aqi_mean_30d": 8.520000457763672,
-        "aqi_mean_3d": 5.690000057220459
+        "aqi_today": 15.90999984741211,
+        "pm2_5_today": 12.510000228881836,
+        "aqi_1d_ago": 11.069999694824219,
+        "wind_speed_target_day": 8.539999961853027,
+        "aqi_mean_30d": 7.570000171661377,
+        "wind_change": 6.03000020980835
       }
     }
   }
